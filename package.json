@@ -1,0 +1,24 @@
+{
+  "name": "cloth-overlap-lab",
+  "description": "Two stage cloths and the outline left when one covers the other.",
+  "version": "0.9.1",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.ts",
+  "dependencies": {
+    "robust-predicates": "2.0.4",
+    "splaytree": "0.1.4",
+    "tinyqueue": "3.0.0"
+  },
+  "devDependencies": {
+    "glob": "11.1.0",
+    "json-stringify-pretty-compact": "2.0.0",
+    "typescript": "5.9.3",
+    "vite": "8.3.1",
+    "vitest": "5.0.2",
+    "@types/node": "22.20.4"
+  },
+  "scripts": {
+    "test": "vitest run"
+  }
+}
